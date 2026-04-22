@@ -1,0 +1,3 @@
+[submodule "Assets/2Sync/Scanning"]
+	path = Assets/2Sync/Scanning
+	url = git@github.com:2SyncXR/2SyncScanning.git
